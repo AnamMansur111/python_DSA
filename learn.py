@@ -481,9 +481,7 @@ for i in range(t):
     m=str(m) #since s is a string and v r adding the m into s....v have to make make. m also a string .
 
     for j in range (n):
-        if m>s[j]:
-            s=s[:j]+m+s[j:]
-            break
+        if
     else:
         s=s+m
     print(s)
