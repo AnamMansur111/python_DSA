@@ -434,7 +434,8 @@ for i in range (n):
     k=0
     s="codeforces"
     p=input("")
-   
+    for j in range(10):
+        if s[j]!=p[j]:
             k+=1
 
     print (k)
@@ -480,7 +481,9 @@ for i in range(t):
     m=str(m) #since s is a string and v r adding the m into s....v have to make make. m also a string .
 
     for j in range (n):
-        if
+        if m>s[j]:
+            s=s[:j]+m+s[j:]
+            break
     else:
         s=s+m
     print(s)
@@ -488,7 +491,9 @@ for i in range(t):
 t=int(input())
 for i in range(t):
     n=int(input())
-    s=input()set(s)==meow:
+    s=input()
+    s=s.lower()
+    if set(s)==meow:
         print ("yes")
     else:
         print ("no")
@@ -496,7 +501,11 @@ for i in range(t):
 t=int(inp
     print(ans)   
 
+t = int(input())
 
+for i in range(t):
+    s = input()
+    for j in range(len(s)):
         if s[0] == s[1]:
             print ("N0")
             break
