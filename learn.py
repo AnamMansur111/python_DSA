@@ -434,8 +434,7 @@ for i in range (n):
     k=0
     s="codeforces"
     p=input("")
-    for j in range(10):
-        if s[j]!=p[j]:
+   
             k+=1
 
     print (k)
