@@ -510,7 +510,6 @@ for i in range(t):
             print ("N0")
             break
         else:
-       
             print("YES")
             break
                
