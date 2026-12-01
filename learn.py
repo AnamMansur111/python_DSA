@@ -394,7 +394,9 @@ os.remove("demo.txt")#to delete a file
 
 f=open("practice.txt","w")
 f.write("Hi everyone\n")
-f.write("we 
+f.write("we are learning file I/O\n")
+f.write("using java\n")
+f.write("i like programming in Java\n")
 
 f.close()
 
@@ -428,7 +430,10 @@ for i in range (n):
        print (s)
     
 n=int(input())
-for i in 
+for i in range (n):
+    k=0
+    s="codeforces"
+    p=input("")
    
             k+=1
 
