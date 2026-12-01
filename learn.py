@@ -430,10 +430,7 @@ for i in range (n):
        print (s)
     
 n=int(input())
-for i in range (n):
-    k=0
-    s="codeforces"
-    p=input("")
+for i in 
    
             k+=1
 
