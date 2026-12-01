@@ -394,9 +394,7 @@ os.remove("demo.txt")#to delete a file
 
 f=open("practice.txt","w")
 f.write("Hi everyone\n")
-f.write("we are learning file I/O\n")
-f.write("using java\n")
-f.write("i like programming in Java\n")
+f.write("we 
 
 f.close()
 
