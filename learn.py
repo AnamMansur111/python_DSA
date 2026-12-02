@@ -513,14 +513,7 @@ for i in range(t):
             print("YES")
             break
                
-t=int(input())#https://codeforces.com/problemset/problem/1807/C
-for i in range(t):
-    n=int(input())
-    s=input()
-    ans ="yes"
-    for j in range(l
-                break
-        if ans=="no":
+t=int(inpu
             break
     print(ans)
 
