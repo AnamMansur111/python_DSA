@@ -520,7 +520,7 @@ for i in range(t):
     ans ="yes"
     for j in range(len(s)):
         for k in range(j+1,len(s)):
-            if s[j]==s[k] and (j%:
+            if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
                 break
         if ans=="no":
@@ -537,6 +537,7 @@ for i in range(t):
             break
     else:
         print(s+str(m))
+        time complexity and space complexity
    """
 
 
