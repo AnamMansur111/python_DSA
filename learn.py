@@ -356,7 +356,7 @@ def calc_sum(n):#calc n no.of natural nums
 
 print(calc_sum(5))
 ........
-contry=["uk","canaday","norway","kuwait"] #print the elements in list 
+
 def print_list(list,idx=0):
     if(idx==len(list)):
         return
