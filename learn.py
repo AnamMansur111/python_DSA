@@ -369,7 +369,7 @@ data=f.read()
 print(data)
 f.close() 
 .............
-f=open("demo.txt","r")
+f=open("demo.txt","r"))
 
 
 line1=f.readline()
