@@ -539,7 +539,8 @@ for i in range(t):
         print(s+str(m))
         terror=bias2+variance+node
         n=n+1
-        
+        underfitting overfitting
+
 
 
    """
