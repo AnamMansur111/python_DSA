@@ -444,7 +444,7 @@ n=int(input())
 for i in range(n):
     s=input()
     if len(set(s))>2:
-        print("YES")
+        print("YES")yes
     else:
         print("NO")
 
