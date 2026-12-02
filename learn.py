@@ -344,7 +344,6 @@ show(6)
 
 def fact(n):
     if(n==0 or n==1):
-    for i=0
         return 1
     return fact(n-1) * n
 
@@ -357,7 +356,7 @@ def calc_sum(n):#calc n no.of natural nums
 
 print(calc_sum(5))
 ........
-
+contry=["uk","canaday","norway","kuwait"] #print the elements in list 
 def print_list(list,idx=0):
     if(idx==len(list)):
         return
@@ -370,7 +369,7 @@ data=f.read()
 print(data)
 f.close() 
 .............
-f=open("demo.txt","r"))
+f=open("demo.txt","r")
 
 
 line1=f.readline()
@@ -402,7 +401,7 @@ f.write("i like programming in Java\n")
 f.close()
 
 x=int(input("enter a number:"))
-nums=(1,3,5,23,56,87,23,12,67,12,5,5,5)
+nums=(1,3,5,23,56,87,23,12,67,12)
 for num in nums:
     if(num==3):
         print("found")
@@ -445,7 +444,7 @@ n=int(input())
 for i in range(n):
     s=input()
     if len(set(s))>2:
-        print("YES")yes
+        print("YES")
     else:
         print("NO")
 
@@ -479,6 +478,7 @@ t=int(input())
 for i in range(t):
     n,m =map(int,input().split())
     s=input()
+    m=str(m) #since s is a string and v r adding the m into s....v have to make make. m also a string .
 
     for j in range (n):
         if m>s[j]:
@@ -513,7 +513,17 @@ for i in range(t):
             print("YES")
             break
                
-t=int(inpu
+t=int(input())#https://codeforces.com/problemset/problem/1807/C
+for i in range(t):
+    n=int(input())
+    s=input()
+    ans ="yes"
+    for j in range(len(s)):
+        for k in range(j+1,len(s)):
+            if s[j]==s[k] and (j%2)!=(k%2):
+                ans="no"
+                break
+        if ans=="no":
             break
     print(ans)
 
