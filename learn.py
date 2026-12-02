@@ -538,7 +538,9 @@ for i in range(t):
     else:
         print(s+str(m))
         terror=bias2+variance+node
+        n=n+1
         
+
 
    """
 
