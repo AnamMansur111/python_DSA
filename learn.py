@@ -518,10 +518,7 @@ for i in range(t):
     n=int(input())
     s=input()
     ans ="yes"
-    for j in range(len(s)):
-        for k in range(j+1,len(s)):
-            if s[j]==s[k] and (j%2)!=(k%2):
-                ans="no"
+    for j in range(l
                 break
         if ans=="no":
             break
