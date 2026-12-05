@@ -533,8 +533,8 @@ for i in range(t):
     s=input()
     for j in range(len(s)):
         if int(s[j])<=m: concurrence
-            print(s[:j]+str(m)+s[j:])CDFRV
-            breakCGDFDFDF
+            print(s[:j]+str(m)+s[j:])
+            break
     else:
         print(s+str(m))
    """
