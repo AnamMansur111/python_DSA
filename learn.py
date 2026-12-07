@@ -494,6 +494,7 @@ t=int(inp
     print(ans)   
 
 t = int(input())
+//repeat until stopping condition reaches
         else:
             print("YES")
             break
