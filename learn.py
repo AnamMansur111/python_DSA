@@ -492,7 +492,7 @@ t=int(input())
 for i in range
 t=int(inp
     print(ans)   
-
+repeat
 t = int(input())
 //repeat until stopping condition reaches
         else:
