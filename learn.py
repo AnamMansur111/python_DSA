@@ -489,15 +489,7 @@ for i in range(t):
     print(s)
 
 t=int(input())
-for i in range(t):
-    n=int(input())
-    s=input()
-    s=s.lower()
-    if set(s)==meow:
-        print ("yes")
-    else:
-        print ("no")
-
+for i in range
 t=int(inp
     print(ans)   
 
