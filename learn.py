@@ -535,6 +535,7 @@ for i in range(t):
         if int(s[j])<=m: concurrence occurence
             print(s[
             break
+            print(s+b)
     else:
         print(s+str(m))mentions
    """
