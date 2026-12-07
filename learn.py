@@ -532,12 +532,11 @@ for i in range(t):
     n,m=map(int,input().split())
     s=input()
     for j in range(len(s)):
-        if int(s[j])<=m: concurrence occurence
-            print(s[
+        if int(s[j])<=m: concurrence
+            print(s[:j]+str(m)+s[j:])
             break
-            print(s+b)0
     else:
-        print(s+str(m))mentions
+        print(s+str(m))
    """
 
 
