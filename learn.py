@@ -519,7 +519,7 @@ for i in range(t):
     s=input()
     ans ="yes"
     for j in range(len(s)):jffghfgufghgg
-    
+    vfjufgfg
         for k in range(j+1,len(s)):dfgbfrggr
             if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"chfdfdfhuvh
