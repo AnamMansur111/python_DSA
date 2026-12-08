@@ -519,7 +519,7 @@ for i in range(t):
     s=input()
     ans ="yes"
     for j in range(len(s)):
-        for k in range(j+1,len(s)):
+        for k in range(j+1,len(s)):dfgb
             if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
                 breakconcurrence
