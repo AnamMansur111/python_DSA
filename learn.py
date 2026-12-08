@@ -496,12 +496,7 @@ for i in range(t):
     if set(s)==meow:
         print ("yes")
     else:
-        print ("no")
-
-            print ("N0")
-            break
-        else:
-            print("YES")
+        pr
             break
                
 t=int(input())#https://codeforces.com/problemset/problem/1807/C
