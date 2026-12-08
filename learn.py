@@ -498,15 +498,6 @@ for i in range(t):
     else:
         print ("no")
 
-t=int(inp
-    print(ans)   
-
-t = int(input())
-
-for i in range(t):
-    s = input()
-    for j in range(len(s)):
-        if s[0] == s[1]:
             print ("N0")
             break
         else:
