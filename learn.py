@@ -521,7 +521,7 @@ for i in range(t):
     for j in range(len(s)):
         for k in range(j+1,len(s)):dfgbfrggr
             if s[j]==s[k] and (j%2)!=(k%2):
-                ans="no"
+                ans="no"chfdfdfhuvh
                 breakconcurrence
         if ans=="no":
             break
