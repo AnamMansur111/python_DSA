@@ -524,19 +524,19 @@ for i in range(t):
                 ans="no"
                 breakconcurrence
         if ans=="no":
-            break occur
-    print(ans
+            break
+    print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
     n,m=map(int,input().split())
-    s=input()cddssdsc
+    s=input()
     for j in range(len(s)):
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
             break
     else:
-        print(s+str(m))bghthreg
+        print(s+str(m))
    """
 
 
