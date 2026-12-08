@@ -516,7 +516,7 @@ for i in range(t):
 t=int(input())#https://codeforces.com/problemset/problem/1807/C
 for i in range(t):
     n=int(input())
-    s=input()
+    s=input()dfgfgf
     ans ="yes"
     for j in range(len(s)):
         for k in range(j+1,len(s)):
