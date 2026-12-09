@@ -505,7 +505,7 @@ t = int(input())
 
 for i in range(t):
     s = input()
-    for j in range(len(s)):rgrf
+    for j in range(len(s)):
         if s[0] == s[1]:
             print ("N0")
             break
@@ -517,23 +517,24 @@ t=int(input())#https://codeforces.com/problemset/problem/1807/C
 for i in range(t):
     n=int(input())
     s=input()
-    ans ="ye
+    ans ="yes"
+    for j in range(len(s)):
         for k in range(j+1,len
                 ans="no"feferrtg
-                breakconcurrence occurenc
+                breakconcurrence occurence
         if ans=="no":
             break
     print(ans)
-answer
+
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
     n,m=map(int,input().split())
     s=input()
     for j in range(len(s)):
         if int(s[j])<=m: concurrence
-            print(s[:j]+str(m)+s[j:])r4rffv
+            print(s[:j]+str(m)+s[j:])
             break
-    else:print
+    else:
         print(s+str(m))
    """
 
