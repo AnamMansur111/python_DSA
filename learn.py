@@ -520,7 +520,7 @@ for i in range(t):
     ans ="ye
         for k in range(j+1,len
                 ans="no"feferrtg
-                breakconcurrence occurence
+                breakconcurrence occurenc
         if ans=="no":
             break
     print(ans)
