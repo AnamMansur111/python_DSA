@@ -524,7 +524,7 @@ for i in range(t):
                 ans="no"
                 vvfvffvfvf
         if ans=="no":
-            break
+            breakfffrf
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
