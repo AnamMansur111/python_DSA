@@ -509,7 +509,7 @@ for i in range(t):
         if s[0] == s[1]:
             print ("N0")
             break
-        else:
+        else:feferfr
             print("YES")
             break
                
