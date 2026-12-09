@@ -509,7 +509,7 @@ for i in range(t):
         if s[0] == s[1]:
             print ("N0")
             break
-        else:feferfr
+        else:
             print("YES")
             break
                
@@ -520,11 +520,11 @@ for i in range(t):
     ans ="yes"
     for j in range(len(s)):
         for k in range(j+1,len(s)):
-            if s[j]==s[k] and (j%2)!=(k%2):frgtgtgg
+            if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
-                vvfvffvfvf
+                breakconcurrence
         if ans=="no":
-            breakfffrf
+            break
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
