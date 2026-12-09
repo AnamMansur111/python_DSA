@@ -533,7 +533,7 @@ for i in range(t):
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
             break
-    else:
+    else:print
         print(s+str(m))
    """
 
