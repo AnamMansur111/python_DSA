@@ -521,7 +521,7 @@ for i in range(t):
     for j in range(len(s)):
         for k in range(j+1,len
                 ans="no"feferrtg
-                breakconcurrence
+                breakconcurrence occurence
         if ans=="no":
             break
     print(ans)
