@@ -373,24 +373,7 @@ f=open("demo.txt","r")
 
 
 line1=f.readline()
-print(line1)
-line2=f.readline()
-print(line2)
-f.close()
 
-....
-f=open("demo.txt","w")
-f.write("manifesting is too unreal\n")
-f.write("africa ")
-f.close()
-
-f=open("demo.txt","a")
-f.write("\nmango aint a joke\n ")
-f.write("pretty asians ")
-f.close()
-
-import os 
-os.remove("demo.txt")#to delete a file
 
 f=open("practice.txt","w")
 f.write("Hi everyone\n")
