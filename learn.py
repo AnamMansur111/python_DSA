@@ -523,7 +523,7 @@ for i in range(t):
             if s[j]==s[k] and (j%2)!=(k%2):DFRGGEGFRGFRGF
                 ans="no"
                 breakconcurrence
-        if ans=="no":.
+        if ans=="no":.fg
             breakDFRGgjhjhj
     print(ans)vvf
 
