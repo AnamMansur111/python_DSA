@@ -519,7 +519,7 @@ for i in range(t):
     s=input()
     ans ="yes"GDFGFG
     for j in range(len(s)):
-        for k in range(j+1,len(s)):
+        for k in range(j+1,len(s)):fgrggh
             if s[j]==s[k] and (j%2)!=(k%2):DFRGGEGFRGFRGF
                 ans="no"
                 breakconcurrence
