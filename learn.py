@@ -420,14 +420,6 @@ else:
           
 n=int(input())
 for i in range (n):
-    s=input()
-
- 
-    if len(s)>10:
-        print (s[0]+str(len(s)-2)+s[-1])//we r using str ...cos ..s[0] and s[-1]willl retirn string(letter)and len(s)-2 gives 10 which is integer
-        #so we r converting integer to string ..coz string and integer together is not possible
-    else:
-       print (s)
     
 n=int(input())
 for i in range (n):
