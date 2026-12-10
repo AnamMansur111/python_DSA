@@ -517,7 +517,7 @@ t=int(input())#https://codeforces.com/problemset/problem/1807/C
 for i in range(t):
     n=int(input())
     s=input()
-    ans ="yes"
+    ans ="yes"GDFGFG
     for j in range(len(s)):
         for k in range(j+1,len(s)):
             if s[j]==s[k] and (j%2)!=(k%2):DFRGGEG
