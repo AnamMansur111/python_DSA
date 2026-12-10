@@ -373,7 +373,24 @@ f=open("demo.txt","r")
 
 
 line1=f.readline()
+print(line1)
+line2=f.readline()
+print(line2)
+f.close()
 
+....
+f=open("demo.txt","w")
+f.write("manifesting is too unreal\n")
+f.write("africa ")
+f.close()
+
+f=open("demo.txt","a")
+f.write("\nmango aint a joke\n ")
+f.write("pretty asians ")
+f.close()
+
+import os 
+os.remove("demo.txt")#to delete a file
 
 f=open("practice.txt","w")
 f.write("Hi everyone\n")
@@ -403,6 +420,14 @@ else:
           
 n=int(input())
 for i in range (n):
+    s=input()
+
+ 
+    if len(s)>10:
+        print (s[0]+str(len(s)-2)+s[-1])//we r using str ...cos ..s[0] and s[-1]willl retirn string(letter)and len(s)-2 gives 10 which is integer
+        #so we r converting integer to string ..coz string and integer together is not possible
+    else:
+       print (s)
     
 n=int(input())
 for i in range (n):
@@ -427,7 +452,20 @@ for i in range(n):
 t=int(input())
 for i in range(t):
     n=int(input())
+    s=input()
+    ans="yes"
 
+    for j in range(n):
+        for k in range(j+1,n):
+            if s[j]==s[k] and (j%2)!=(k%2):
+                ans ="no"
+                break
+            if ans ==" no":
+                break
+    print(ans)   
+     
+t=int(input())
+for i in range(t):
     n=int(input())
     m=int(input())
     s=str(input())
@@ -438,6 +476,12 @@ for i in range(t):
 
 t=int(input())
 for i in range(t):
+    n,m =map(int,input().split())
+    s=input()
+    m=str(m) #since s is a string and v r adding the m into s....v have to make make. m also a string .
+
+    for j in range (n):
+        if m>s[j]:
             s=s[:j]+m+s[j:]
             break
     else:
@@ -484,11 +528,14 @@ for i in range(t):
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
-for i in r
+for i in range(t):
+    n,m=map(int,input().split())
+    s=input()
+    for j in range(len(s)):
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
-            breakpoi
-    else:hu
+            break
+    else:
         print(s+str(m))
    """
 
