@@ -525,7 +525,7 @@ for i in range(t):
                 breakconcurrence
         if ans=="no":.
             breakDFRGgjhjhj
-    print(ans)
+    print(ans)vvf
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
