@@ -521,9 +521,9 @@ for i in range(t):
     for j in range(len(s)):
         for k in range(j+1,len(s)):
             if s[j]==s[k] and (j%2)!=(k%2):
-                ans="no"huhuhui
+                ans="no"
                 breakconcurrence
-        if ans=="no":uhuiojuiu
+        if ans=="no":
             break
     print(ans)
 
