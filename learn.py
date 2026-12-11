@@ -503,7 +503,6 @@ t=int(inp
 git commit -m "Added new solution"
 git push
 
-
 t = int(input())
 
 for i in range(t):
