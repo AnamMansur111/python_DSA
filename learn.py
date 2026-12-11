@@ -435,7 +435,7 @@ for i in range (n):
     s="codeforces"
     p=input("")
     for j in range(10):
-        if s[j]!=p[j]:ijuhgtg79u
+        if s[j]!=p[j]:
             k+=1
 
     print (k)
