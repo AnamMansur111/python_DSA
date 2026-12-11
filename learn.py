@@ -499,7 +499,10 @@ for i in range(t):
         print ("no")
 
 t=int(inp
-    print(ans)   
+    print(ans)   ikikoikgit add .
+git commit -m "Added new solution"
+git push
+
 
 t = int(input())
 
