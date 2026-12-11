@@ -499,9 +499,7 @@ for i in range(t):
         print ("no")
 
 t=int(inp
-    print(ans)   ikikoikgit add .
-git commit -m "Added new solution"
-git push
+    print(ans)   
 
 t = int(input())
 
@@ -537,7 +535,7 @@ for i in range(t):
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
             break
-    else:ikijij
+    else:
         print(s+str(m))
    """
 
