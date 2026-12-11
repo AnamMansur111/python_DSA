@@ -431,7 +431,7 @@ for i in range (n):
     
 n=int(input())
 for i in range (n):
-    k=0
+    k=0iji9ii9i
     s="codeforces"
     p=input("")
     for j in range(10):
