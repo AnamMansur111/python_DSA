@@ -510,7 +510,7 @@ for i in range(t):
             print ("N0")
             break
         else:
-            print("YES")print
+            print("YES")
             break
                
 t=int(input())#https://codeforces.com/problemset/problem/1807/C
