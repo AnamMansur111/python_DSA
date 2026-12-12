@@ -505,7 +505,7 @@ t = int(input())
 
 for i in range(t):
     s = input()
-    for j in range(len(s)):jkuiii
+    for j in range(len(s)):
         if s[0] == s[1]:
             print ("N0")
             break
@@ -520,7 +520,7 @@ for i in range(t):
     ans ="yes"
     for j in range(len(s)):
         for k in range(j+1,len(s)):gdfghyj
-            if s[j]==s[k] and (j%2)!=(k%2):gthyu
+            if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
                 breakconcurrence
         if ans=="no":gtrhgn
