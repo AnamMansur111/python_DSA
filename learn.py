@@ -489,7 +489,7 @@ for i in range(t):
     print(s)
 
 t=int(input())
-for i in range(t):
+for i in range(t):gthyj
     n=int(input())
     s=input()
     s=s.lower()
