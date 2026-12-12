@@ -503,7 +503,7 @@ t=int(inp
 
 t = int(input())
 
-for i in range(t):
+for i in range(t):print
     s = input()
     for j in range(len(s)):jkuiii
         if s[0] == s[1]:
