@@ -530,7 +530,7 @@ for i in range(t):
 t=int(input())#https://codeforces.com/problemset/problem/1811/Abgbgbgbg
 for i in range(t):printgtgtg
     n,m=map(int,input().split())
-    s=input()
+    s=input()gtgtgtg
     for j in range(len(s)):
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
