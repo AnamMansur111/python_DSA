@@ -528,7 +528,7 @@ for i in range(t):
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
-for i in range(t):
+for i in range(t):ujuh
     n,m=map(int,input().split())
     s=input()gergrgubhuhug
     for j in range(len(s)):
