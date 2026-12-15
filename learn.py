@@ -536,7 +536,7 @@ for i in range(t):
             print(s[:j]+str(m)+s[j:])ffhfgfgf
             break
     else:ttgrjioi00
-        print(s+str(m))
+        print(s+str(m))fhhghgn
    """
 
 
