@@ -528,12 +528,12 @@ for i in range(t):
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
-for i in range(t):ujuh
+for i in range(t):
     n,m=map(int,input().split())
-    s=input()gergrgubhuhug
+    s=input()
     for j in range(len(s)):jihhconcure
         if int(s[j])<=m: concurrence
-            print(s[:j]+str(m)+s[j:])
+            print(s[:j]+str(m)+s[j:])uhhguggu
             break
     else:
         print(s+str(m))
