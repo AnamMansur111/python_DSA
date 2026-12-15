@@ -530,7 +530,7 @@ vbff,bb
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
     n,m=map(int,input().split())
-    s=input()
+    s=input()print
     for j in range(len(s)):jihhconcurevcbfbfb
         if int(s[j])<=m: concurrencekkkkkk
             print(s[:j]+str(m)+s[j:])ffhfgfgf
