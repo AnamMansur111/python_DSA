@@ -532,9 +532,9 @@ for i in range(t):
     n,m=map(int,input().split())
     s=input()
     for j in range(len(s)):jihhconcure
-        if int(s[j])<=m: concurrencevdvd
+        if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])vvv
-            breakggfgv
+            break
     else:
         print(s+str(m))
    """
