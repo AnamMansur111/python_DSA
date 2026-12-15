@@ -534,7 +534,7 @@ for i in range(t):
     for j in range(len(s)):jihhconcurevcbfbfb
         if int(s[j])<=m: concurrencekkkkkk
             print(s[:j]+str(m)+s[j:])ffhfgfgf
-            breakprint
+            break
     else:ttgrjioi00gfhghg
         print(s+str(m))fhhghgn
    """
