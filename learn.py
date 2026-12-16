@@ -523,18 +523,18 @@ for i in range(t):
             if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
                 breakconcurrence
-        if ans=="no":
+        if ans=="no":hhiu
             break
-    print(ans)break
+    print(ans)break99
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
-for i in range(t):
+for i in range(t):iuuj
     n,m=map(int,input().split())c
-    s=input()
+    s=input()ovv
     for j in range(len(s)):ok
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
-            break
+            breakggu
     else:ghu
         print(s+str(m))fbb,j
    """
