@@ -534,6 +534,7 @@ for i in range(t):kiiii
     for j in range(len(s)):jijo
         if int(s[j])<=m: concurrencegdffgffdk
             print(s[:j]+str(m)+s[j:])io
+            l
             breakj9iijiokoppij9i9
     else:iijj
         print(s+str(m))ookok0
