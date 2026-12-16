@@ -531,7 +531,7 @@ t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
     n,m=map(int,input().split())fvfvvc
     s=input()d
-    for j in range(len(s)):
+    for j in range(len(s)):jijo
         if int(s[j])<=m: concurrencegdffgffd
             print(s[:j]+str(m)+s[j:])
             breakj9iijiokoppij9i9
