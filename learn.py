@@ -537,7 +537,7 @@ for i in range(t):
             break
     else:
         print(s+str(m))
-   
+   print
 for i. range og l occurence 
 """
 
