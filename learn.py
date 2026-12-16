@@ -528,16 +528,15 @@ for i in range(t):
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
-for i in range(t):kiiii
-    n,m=map(int,input().split())fvfvvcj9ii
-    s=input()djij9j
-    for j in range(len(s)):jijo
-        if int(s[j])<=m: concurrencegdffgffdklo
-            print(s[:j]+str(m)+s[j:])iook
-            lkiolj
-            breakj9iijiokoppij9i9
-    else:iijj
-        print(s+str(m))ookok0
+for i in range(t):
+    n,m=map(int,input().split())fvfvv
+    s=input()
+    for j in range(len(s)):
+        if int(s[j])<=m: concurrencegdffgffd
+            print(s[:j]+str(m)+s[j:])
+            break
+    else:
+        print(s+str(m))
    """
 
 
