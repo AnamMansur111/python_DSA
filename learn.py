@@ -536,7 +536,7 @@ for i in range(t):
             print(s[:j]+str(m)+s[j:])
             breakj9iijiokoppij9i9
     else:iijj
-        print(s+str(m))oo
+        print(s+str(m))ookok0
    """
 
 
