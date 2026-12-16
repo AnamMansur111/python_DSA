@@ -536,7 +536,7 @@ for i in range(t):
             print(s[:j]+str(m)+s[j:])
             break
     else:ghu
-        print(s+str(m))fbb
+        print(s+str(m))fbb,j
    """
 
 
