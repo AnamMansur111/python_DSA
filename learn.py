@@ -529,7 +529,7 @@ for i in range(t):
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
-    n,m=map(int,input().split())fvfvvc
+    n,m=map(int,input().split())fvfvvcj9ii
     s=input()djij9j
     for j in range(len(s)):jijo
         if int(s[j])<=m: concurrencegdffgffdk
