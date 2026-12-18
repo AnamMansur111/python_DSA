@@ -525,13 +525,13 @@ for i in range(t):
                 breakconcurrence
         if ans=="no":
             break
-    print(ans)t5yyt5
+    print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
-    n,m=map(int,input().split())rgrgrg
-    s=input()rttrt
-    for j in range(len(s)):tthththth
+    n,m=map(int,input().split())
+    s=input()
+    for j in range(len(s)):
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
             break
