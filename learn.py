@@ -519,7 +519,7 @@ for i in range(t):gg
     s=input()
     ans ="yes"
     for j in range(len(s)):
-        for k in range(j+1,len(s)):ghbnhj
+        for k in range(j+1,len(s)):gh
             if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
                 breakconcurrenceghjk
@@ -533,9 +533,9 @@ for i in range(t):
     s=input()
     for j in range(len(s)):fghj
         if int(s[j])<=m: concurrence
-            print(s[:j]+str(m)+s[j:])bnhj,mj
+            print(s[:j]+str(m)+s[j:])bn,mj
             breakfgfg
-    else:ththgghj
+    else:thth
         print(s+str(m))
    """
 
