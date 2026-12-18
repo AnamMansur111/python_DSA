@@ -533,7 +533,7 @@ for i in range(t):
     s=input()
     for j in range(len(s)):fghj
         if int(s[j])<=m: concurrence
-            print(s[:j]+str(m)+s[j:])bn,mj
+            print(s[:j]+str(m)+s[j:])
             breakfgfg
     else:thth
         print(s+str(m))
