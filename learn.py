@@ -522,7 +522,7 @@ for i in range(t):gg
         for k in range(j+1,len(s)):gh
             if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
-                breakconcurrence
+                breakconcurrenceghjk
         if ans=="no":
             break
     print(ans)
