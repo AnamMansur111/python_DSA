@@ -532,7 +532,7 @@ for i in range(t):
     n,m=map(int,input().split())rgrgrg
     s=input()rttrt
     for j in range(len(s)):tththththtytyt
-        if int(s[j])<=m: concurrence
+        if int(s[j])<=m: concurrencefrgrgg
             print(s[:j]+str(m)+s[j:])
             break
     else:
