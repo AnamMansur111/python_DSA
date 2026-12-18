@@ -514,7 +514,7 @@ for i in range(t):
             break
                
 t=int(input())#https://codeforces.com/problemset/problem/1807/C
-for i in range(t):
+for i in range(t):gg
     n=int(input())
     s=input()
     ans ="yes"
