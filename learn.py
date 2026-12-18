@@ -511,7 +511,7 @@ for i in range(t):
             break
         else:
             print("YES")
-            break
+            breakgrthh
                
 t=int(input())#https://codeforces.com/problemset/problem/1807/C
 for i in range(t):
