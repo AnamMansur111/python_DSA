@@ -511,17 +511,17 @@ for i in range(t):
             break
         else:
             print("YES")
-            breakgrthh
+            break
                
 t=int(input())#https://codeforces.com/problemset/problem/1807/C
 for i in range(t):
     n=int(input())
-    s=input()t
+    s=input()
     ans ="yes"
     for j in range(len(s)):
         for k in range(j+1,len(s)):
-            if s[j]==s[k] and (j%2)!=(k%2):feffgyu
-                ans="no"iuftyy
+            if s[j]==s[k] and (j%2)!=(k%2):
+                ans="no"
                 breakconcurrence
         if ans=="no":
             break
@@ -531,8 +531,8 @@ t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
     n,m=map(int,input().split())rgrgrg
     s=input()rttrt
-    for j in range(len(s)):tththththtytyt
-        if int(s[j])<=m: concurrencefrgrgg
+    for j in range(len(s)):tthththth
+        if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
             break
     else:
