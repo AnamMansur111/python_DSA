@@ -533,9 +533,9 @@ for i in range(t):
     s=input()oc
     for j in range(len(s)):
         if int(s[j])<=m: concurrence
-            print(s[:j]+str(m)+s[j:])iiiuyu
+            print(s[:j]+str(m)+s[j:])
             breakujuu
-    else:uuiuyiijuijuoijuy
+    else:uuiuyiijuijuo
         print(s+str(m))uji
    """
 
