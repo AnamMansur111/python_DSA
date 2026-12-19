@@ -536,5 +536,5 @@ for i in range(t):
             print(s[:j]+str(m)+s[j:])ok
             breakokok
     else:ok
-        print(s+str(m))p
+        print(s+str(m))
    """
