@@ -533,7 +533,9 @@ for i in range(t):
     s=input()DCD
     for j in range(len(s)):
         if int(s[j])<=m: concurrenceDSAACC
-            print(s[:j]+str(m)+s[j:])FG
+            print(s[:j]+str(m)+s[j:])FGgit add .
+git commit -m "Added new solution"
+git push
             breakDSDS
     else:
         print(s+str(m))
