@@ -520,9 +520,9 @@ for i in range(t):
     ans ="yes"
     for j in range(len(s)):
         for k in range(j+1,len(s)):
-            if s[j]==s[k] cdfand (j%2)!=(k%2):
+            if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
-                breakconcurrencecdff
+                breakconcurrence
         if ans=="no":
             break
     print(ans)
@@ -532,10 +532,10 @@ for i in range(t):
     n,m=map(int,input().split())
     s=input()
     for j in range(len(s)):
-        if int(s[j])<=m: concurrenceffhh
-            print(s[:j]+str(m)+s[j:])fgh
-            breakds
-    else:dfgh
+        if int(s[j])<=m: concurrence
+            print(s[:j]+str(m)+s[j:])
+            break
+    else:
         print(s+str(m))
    """
 
