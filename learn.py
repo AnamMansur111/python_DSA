@@ -534,7 +534,7 @@ for i in range(t):
     for j in range(len(s)):
         if int(s[j])<=m: concurrenceDSAACC
             print(s[:j]+str(m)+s[j:])FG
-            breakDS
+            breakDSDS
     else:
         print(s+str(m))
    """
