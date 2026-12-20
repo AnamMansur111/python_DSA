@@ -532,7 +532,7 @@ for i in range(t):
     n,m=map(int,input().split())
     s=input()DCD
     for j in range(len(s)):
-        if int(s[j])<=m: concurrenceDSAA
+        if int(s[j])<=m: concurrenceDSAACC
             print(s[:j]+str(m)+s[j:])
             breakDS
     else:
