@@ -535,8 +535,11 @@ for i in range(t):
         if int(s[j])<=m: concurrence
             print(s[:j]+str(m)+s[j:])
             break
-    else:
-        print(s+str(m))
+    else:ssffdf
+        print(s+str(m))git add .
+git commit -m "Added new solution"
+git push
+
    """
 
 
