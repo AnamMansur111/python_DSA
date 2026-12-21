@@ -522,7 +522,7 @@ for i in range(t):
         for k in range(j+1,len(s)):
             if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
-                breakconcurrencebvbvb
+                breakconcurrence
         if ans=="no":
             break
     print(ans)
@@ -533,7 +533,7 @@ for i in range(t):
     s=input()
     for j in range(len(s)):
         if int(s[j])<=m: concurrence
-            print(s[:j]+str(m)+s[j:])bvfg
+            print(s[:j]+str(m)+s[j:])
             break
     else:vvcvc
         print(s+str(m))
