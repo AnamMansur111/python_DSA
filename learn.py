@@ -532,7 +532,7 @@ for i in range(t):bkg
     n,m=map(int,input().split())fdfdfd
     s=input()
     for j in range(len(s)):
-        if int(s[j])<=m: concurrencebfggcfgbvfff
+        if int(s[j])<=m: concurrencebfggcfgb
             print(s[:j]+str(m)+s[j:])bvfg
             breakvfg
     else:vvcvcbgfdvmg
