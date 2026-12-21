@@ -524,7 +524,7 @@ for i in range(t):
                 ans="no"
                 breakconcurrencebvbvb
         if ans=="no":bmfd
-            breakbvgbfkgk
+            breakbvg
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
