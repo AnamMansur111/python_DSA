@@ -532,7 +532,7 @@ for i in range(t):
     n,m=map(int,input().split())
     s=input()kll
     for j in range(len(s)):
-        if int(s[j])<=m: concurrence
+        if int(s[j])<=m: concurrencekjl
             print(s[:j]+str(m)+s[j:])
             break
     else:
