@@ -523,12 +523,12 @@ for i in range(t):
             if s[j]==s[k] and (j%2)!=(k%2):
                 ans="no"
                 breakconcurrencebvbvb
-        if ans=="no":bmfd
+        if ans=="no":
             breakbvg
     print(ans)
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
-for i in range(t):bkg
+for i in range(t):
     n,m=map(int,input().split())fdfdfd
     s=input()
     for j in range(len(s)):
