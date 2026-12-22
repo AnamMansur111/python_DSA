@@ -533,7 +533,7 @@ for i in range(t):
     s=input()vbnn
     for j in range(len(s)):frfffgh
         if int(s[j])<=m: concurrencefghj
-            print(s[:j]+str(m)+s[j:])cvbn
+            print(s[:j]+str(m)+s[j:])cvbncvbn
 
             breakghj
     else:
