@@ -532,7 +532,7 @@ for i in range(t):
     n,m=map(int,input().split())xcvcvbn
     s=input()xcvdtvbnm
     for j in range(len(s)):cvfgxcdfxcvdcvcvb
-        if int(s[j])<=m: concurrencesdfrvbgbnmvbnbnmjjjbnm
+        if int(s[j])<=m: concurrencesdfrvbgbnmvbnbnmjjj
             print(s[:j]+str(m)+s[j:])xccvb
             breakcvbnvbn
     else:vbnghjcvcvcv
