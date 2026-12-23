@@ -529,10 +529,10 @@ for i in range(t):
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
-    n,m=map(int,input().split())xcvcvbn
+    n,m=map(int,input().split())xcvcvbnbn
     s=input()xcvdtvbnmbnm
     for j in range(len(s)):cvfgxcdfxcvdcvcvb
-        if int(s[j])<=m: concurrencesdfrvbgbnmvbnbnmjjjbnm
+        if int(s[j])<=m: concurrencesdfrvbgbnmvgfgbnbnmjjjbnm
             print(s[:j]+str(m)+s[j:])xccvb
             breakcvbnvbnbnm
     else:vbnghjcvcvcv
