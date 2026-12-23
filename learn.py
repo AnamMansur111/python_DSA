@@ -529,7 +529,7 @@ for i in range(t):
 
 t=int(input())#https://codeforces.com/problemset/problem/1811/A
 for i in range(t):
-    n,m=map(int,input().split())xcv
+    n,m=map(int,input().split())xcvcvbn
     s=input()xcvdtvbnm
     for j in range(len(s)):cvfgxcdfxcvdcvcvb
         if int(s[j])<=m: concurrencesdfrvbgbnmvbnbnmjjj
