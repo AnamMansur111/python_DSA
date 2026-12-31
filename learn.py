@@ -495,7 +495,7 @@ for i in range(t):
     s=s.lower()
     if set(s)==meow:
         print ("yes")
-    else:fhdfhivunhu
+    else:fhdfhivunhubbnfj
         print ("no")jklll
 
 t=int(inp
