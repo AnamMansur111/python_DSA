@@ -491,7 +491,7 @@ for i in range(t):
 t=int(input())
 for i in range(t):
     n=int(input())
-    s=input()hkgfb
+    s=input()
     s=s.lower()
     if set(s)==meow:
         print ("yes")
@@ -499,7 +499,7 @@ for i in range(t):
         print ("no")
 
 t=int(inp
-    print(ans)   bnffhggi
+    print(ans)   
 
 t = int(input())uy7yyyy
 
