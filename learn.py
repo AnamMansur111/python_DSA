@@ -497,7 +497,7 @@ for i in range(t):
         print ("yes")
     else:
         print ("no")
-
+lkkj
 t=int(inp
     print(ans)   
 
