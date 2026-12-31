@@ -495,13 +495,13 @@ for i in range(t):
     s=s.lower()
     if set(s)==meow:
         print ("yes")
-    else:fhdfhivunhu
+    else:
         print ("no")
 
 t=int(inp
-    print(ans)   j9i09
+    print(ans)   
 
-t = int(input())udhfihyhuih
+t = int(input())
 
 for i in range(t):
     s = input()
