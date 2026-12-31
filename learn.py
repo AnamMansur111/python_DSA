@@ -496,7 +496,7 @@ for i in range(t):
     if set(s)==meow:
         print ("yes")
     else:fhdfhivunhu
-        print ("no")
+        print ("no")jklll
 
 t=int(inp
     print(ans)   j9i09
