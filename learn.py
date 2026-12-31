@@ -503,7 +503,7 @@ t=int(inp
 
 t = int(input())uy7yyyy
 
-for i in range(t):
+for i in range(t):hjkdyffu
     s = input()
     for j in range(len(s)):
         if s[0] == s[1]:
