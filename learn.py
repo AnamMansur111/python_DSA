@@ -501,7 +501,7 @@ for i in range(t):
 t=int(inp
     print(ans)   
 
-t = int(input())uy7yyyy
+t = int(input())
 
 for i in range(t):
     s = input()
