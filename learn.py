@@ -491,7 +491,7 @@ for i in range(t):
 t=int(input())
 for i in range(t):
     n=int(input())
-    s=input()
+    s=input()hkgfb
     s=s.lower()
     if set(s)==meow:
         print ("yes")
