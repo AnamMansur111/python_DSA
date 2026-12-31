@@ -494,7 +494,7 @@ for i in range(t):
     s=input()hkgfb
     s=s.lower()
     if set(s)==meow:
-        print ("yes")
+        print ("yes")cvdk
     else:
         print ("no")
 
