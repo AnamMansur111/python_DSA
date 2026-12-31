@@ -507,7 +507,7 @@ for i in range(t):hjkdyffu
     s = input()
     for j in range(len(s)):
         if s[0] == s[1]:
-            print ("N0")cvfff
+            print ("N0")
             break
         else:
             print("YES")
