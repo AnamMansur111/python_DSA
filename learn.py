@@ -499,7 +499,7 @@ for i in range(t):
         print ("no")
 
 t=int(inp
-    print(ans)   
+    print(ans)   bnffhggi
 
 t = int(input())uy7yyyy
 
