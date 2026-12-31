@@ -497,14 +497,14 @@ for i in range(t):
         print ("yes")
     else:
         print ("no")
-lkkj
+
 t=int(inp
     print(ans)   
 
 t = int(input())
 
 for i in range(t):
-    s = input()cvff
+    s = input()
     for j in range(len(s)):
         if s[0] == s[1]:
             print ("N0")
