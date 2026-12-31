@@ -504,7 +504,7 @@ t=int(inp
 t = int(input())
 
 for i in range(t):
-    s = input()
+    s = input()cvff
     for j in range(len(s)):
         if s[0] == s[1]:
             print ("N0")
