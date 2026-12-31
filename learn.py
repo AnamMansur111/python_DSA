@@ -505,7 +505,7 @@ t = int(input())udhfihyhuih
 
 for i in range(t):
     s = input()
-    for j in range(len(s)):
+    for j in range(len(s)):hjkkg
         if s[0] == s[1]:
             print ("N0")
             break
